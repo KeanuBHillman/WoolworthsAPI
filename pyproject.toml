@@ -1,0 +1,16 @@
+[project]
+name = "woolworths-api"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "context>=0.1.0",
+    "httpx>=0.28.1",
+    "playwright>=1.60.0",
+    "scheme-api",
+    "tabulate>=0.10.0",
+]
+
+[tool.uv.sources]
+scheme-api = { git = "https://github.com/KeanuBHillman/SchemeAPI" }
