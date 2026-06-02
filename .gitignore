@@ -8,3 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Session Token
+woolworths_session.json
