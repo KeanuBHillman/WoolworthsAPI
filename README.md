@@ -2,6 +2,12 @@
 
 Simple Python wrapper for querying Woolworths products.
 
+## Installation
+
+```bash
+uv add git+https://github.com/KeanuBHillman/WoolworthsAPI
+```
+
 ## Search Products
 
 Search for products by keyword.
